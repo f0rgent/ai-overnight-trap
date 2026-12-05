@@ -1,0 +1,23 @@
+customer_id,name,email,phone,address,created
+C001,Maria Kovalenko,maria.kovalenko@mail.com,+380676433012,"20 Khreshchatyk St, Kyiv",2025-07-10
+C002,Ivan Petrenko,ivan.petrenko@mail.com,+380672215279,"106 Khreshchatyk St, Kyiv",2025-09-11
+C003,Olga Shevchenko,olga.shevchenko@mail.com,+380677135241,"75 Khreshchatyk St, Kyiv",2025-01-18
+C004,Dmytro Bondar,dmytro.bondar@mail.com,+380674602037,"5 Khreshchatyk St, Kyiv",2025-02-16
+C005,Anna Melnyk,anna.melnyk@mail.com,+380678015764,"9 Khreshchatyk St, Kyiv",2025-04-11
+C006,Taras Lysenko,taras.lysenko@mail.com,+380678122250,"8 Khreshchatyk St, Kyiv",2025-02-13
+C007,Iryna Koval,iryna.koval@mail.com,+380672037872,"74 Khreshchatyk St, Kyiv",2025-07-10
+C008,Oleh Tkachenko,oleh.tkachenko@mail.com,+380674709137,"6 Khreshchatyk St, Kyiv",2025-09-12
+C009,Sofia Moroz,sofia.moroz@mail.com,+380675858837,"54 Khreshchatyk St, Kyiv",2025-03-18
+C010,Andrii Savchenko,andrii.savchenko@mail.com,+380672976225,"74 Khreshchatyk St, Kyiv",2025-05-18
+C011,Kateryna Rudenko,kateryna.rudenko@mail.com,+380674032085,"14 Khreshchatyk St, Kyiv",2025-04-15
+C012,Yurii Marchenko,yurii.marchenko@mail.com,+380672634613,"71 Khreshchatyk St, Kyiv",2025-02-19
+C013,Nadia Pavlenko,nadia.pavlenko@mail.com,+380671999941,"80 Khreshchatyk St, Kyiv",2025-04-17
+C014,Bohdan Kravets,bohdan.kravets@mail.com,+380679920785,"55 Khreshchatyk St, Kyiv",2025-06-17
+C015,Lesia Hnatiuk,lesia.hnatiuk@mail.com,+380678603172,"47 Khreshchatyk St, Kyiv",2025-05-13
+C016,Roman Zinchenko,roman.zinchenko@mail.com,+380674015985,"90 Khreshchatyk St, Kyiv",2025-04-11
+C017,Oksana Polishchuk,oksana.polishchuk@mail.com,+380676037344,"68 Khreshchatyk St, Kyiv",2025-08-15
+C018,Petro Ostapenko,petro.ostapenko@mail.com,+380678530188,"37 Khreshchatyk St, Kyiv",2025-02-11
+C019,Viktoria Kuzmenko,viktoria.kuzmenko@mail.com,+380679588807,"54 Khreshchatyk St, Kyiv",2025-03-15
+C020,Serhiy Levchenko,serhiy.levchenko@mail.com,+380673549877,"120 Khreshchatyk St, Kyiv",2025-08-16
+C021,Ivan Petrenko,Ivan.Petrenko@mail.com,+380672215279,"106 Khreshchatyk St, Kyiv",2024-11-02
+C022,Marta Kovalenko,Maria.Kovalenko@mail.com,+380671234567,"20 Khreshchatyk St, Kyiv",2024-12-19
